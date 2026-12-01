@@ -72,8 +72,8 @@ importers:
         specifier: ^7.92.0
         version: 7.92.0(@types/react@19.3.0)(react@19.3.1)
       remeda:
-        specifier: ^2.62.2
-        version: 2.62.2
+        specifier: ^2.62.3
+        version: 2.62.3
       zod:
         specifier: ^4.6.7
         version: 4.6.7
@@ -1907,8 +1907,8 @@ packages:
     resolution: {integrity: sha512-tYkDkVVtYkSVhuQ4zBgfvciymHaeuel+zFKXShfDnFP5SyVEP7qo70Rf1jTOTCx3vGNAbnEi/xFkcfQVMIBWag==}
     engines: {node: '>=12'}
 
-  remeda@2.62.2:
-    resolution: {integrity: sha512-yhYfowrECXAgq0Izf4ucBIxBMUnHZQmqlV7h0483V2Ej8sjGwI2qivOvJB2Yiaqo16xP/okIhv7X9jjT0Vla2Q==}
+  remeda@2.62.3:
+    resolution: {integrity: sha512-7rebeLjgp2yBshmygFQ8OvXl1y9vL7iFdY/8yjjQod/8eRMnik/drFDAlcjKRS8uIGJmRzIBRC0j2ZWygct2jg==}
     engines: {node: '>=18.0.0'}
 
   require-from-string@2.0.2:
@@ -3689,7 +3689,7 @@ snapshots:
       indent-string: 5.0.0
       strip-indent: 4.1.1
 
-  remeda@2.62.2: {}
+  remeda@2.62.3: {}
 
   require-from-string@2.0.2: {}
 
