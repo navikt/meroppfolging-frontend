@@ -33,7 +33,7 @@
     "axios": "^1.22.0",
     "csp-header": "^6.4.0",
     "date-fns": "^4.4.0",
-    "html-react-parser": "^6.1.10",
+    "html-react-parser": "^6.1.12",
     "nanoid": "^6.0.2",
     "next": "^16.5.1",
     "open": "^11.0.4",
