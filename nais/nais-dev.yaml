@@ -67,7 +67,7 @@ spec:
     outbound:
       rules:
         - application: nav-dekoratoren
-          namespace: personbruker
+          namespace: navno
         - application: meroppfolging-backend
         - application: sykepengedager-informasjon
         - application: flexjar-backend
