@@ -2,6 +2,7 @@ import { BodyShort } from "@navikt/ds-react";
 import type { ReactElement } from "react";
 import { TrackedExternalLink } from "@/components/Link/TrackedExternalLink";
 import AlleredeSoktOmPengestotteExpansionCard from "@/components/UI/AlleredeSoktOmPengestotteExpansionCard";
+import { MedlemskapEosInfoCard } from "@/components/UI/MedlemskapEosInfoCard";
 
 export const TilbakeGradert = (): ReactElement => {
   return (
@@ -12,10 +13,11 @@ export const TilbakeGradert = (): ReactElement => {
         <TrackedExternalLink href="https://www.nav.no/aap">
           arbeidsavklaringspenger (AAP)
         </TrackedExternalLink>
-        , eller en annen økonomisk støtte.
+        , eller en annen pengestøtte.
       </BodyShort>
 
       <AlleredeSoktOmPengestotteExpansionCard />
+      <MedlemskapEosInfoCard />
     </>
   );
 };

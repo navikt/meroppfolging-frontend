@@ -89,6 +89,36 @@ describe("StepHandler", () => {
     expect(push.mock.calls).toEqual([]);
   });
 
+  it.each([
+    ["Jeg er fortsatt syk, men jobber redusert", true],
+    ["Jeg er for syk til å jobbe", true],
+    ["Jeg er frisk og tilbake hos arbeidsgiver", false],
+    ["Jeg skal bytte jobb", false],
+    ["Ingen av alternativene passer", false],
+  ])(
+    "shows EØS membership information for %s: %s",
+    async (answer, shouldShow) => {
+      const { user } = render(<StepHandler senOppfolgingStatus={IkkeSvart} />);
+
+      await user.click(screen.getByRole("radio", { name: answer }));
+      await user.click(screen.getByRole("button", { name: "Neste" }));
+
+      const heading = screen.queryByRole("heading", {
+        name: "Opphold i et annet EØS-land",
+      });
+      if (!shouldShow) {
+        expect(heading).not.toBeInTheDocument();
+        return;
+      }
+      expect(heading).toBeVisible();
+      expect(
+        screen.getByRole("link", {
+          name: "nav.no/medlemskap (åpner i ny fane)",
+        }),
+      ).toHaveAttribute("href", "https://www.nav.no/medlemskap");
+    },
+  );
+
   it.each(["returned failure", "action rejection"])(
     "keeps answers and allows retry after a %s",
     async (failure) => {

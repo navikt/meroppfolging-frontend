@@ -2,6 +2,7 @@ import { BodyLong, BodyShort, GuidePanel, Heading } from "@navikt/ds-react";
 import type { ReactElement } from "react";
 import { TrackedExternalLink } from "@/components/Link/TrackedExternalLink";
 import AlleredeSoktOmPengestotteExpansionCard from "@/components/UI/AlleredeSoktOmPengestotteExpansionCard";
+import { MedlemskapEosInfoCard } from "@/components/UI/MedlemskapEosInfoCard";
 
 export const FortsattSyk = (): ReactElement => {
   return (
@@ -12,11 +13,11 @@ export const FortsattSyk = (): ReactElement => {
         <TrackedExternalLink href="https://www.nav.no/aap">
           arbeidsavklaringspenger
         </TrackedExternalLink>
-        , eller en annen økonomisk støtte.
+        , eller en annen pengestøtte.
       </BodyShort>
       <BodyShort>
-        <b>Du må selv søke om AAP eller annen økonomisk støtte.</b> Dette skjer
-        ikke automatisk.
+        <b>Du må selv søke om AAP eller annen pengestøtte.</b> Dette skjer ikke
+        automatisk.
       </BodyShort>
       <BodyShort>
         Du må være forberedt på å gå ned i inntekt når sykepengene tar slutt.
@@ -39,6 +40,7 @@ export const FortsattSyk = (): ReactElement => {
       </GuidePanel>
 
       <AlleredeSoktOmPengestotteExpansionCard />
+      <MedlemskapEosInfoCard />
     </>
   );
 };
