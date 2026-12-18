@@ -189,8 +189,8 @@ importers:
         specifier: ^2.16.1
         version: 2.16.1
       '@grafana/faro-web-tracing':
-        specifier: ^2.16.0
-        version: 2.16.0
+        specifier: ^2.16.1
+        version: 2.16.1
       '@navikt/aksel-icons':
         specifier: ^8.24.0
         version: 8.24.0
@@ -454,8 +454,8 @@ packages:
   '@grafana/faro-web-sdk@2.16.1':
     resolution: {integrity: sha512-uRTWA16u2eQ/suNVe00jfEA8oZyX/ABb9EAzmpmrq8mSfd5Alik8cxn1rSIed3Au2In/yn4O3l0ONdK70NueKA==}
 
-  '@grafana/faro-web-tracing@2.16.0':
-    resolution: {integrity: sha512-9CVuyzc049Q9YA9uQ3m32JJc7QK7eYOgX8cP7wcAjpaUHkhS5u5WFrftV8ESSjEzXNzU7Q1D0L/pQbxhqrTanA==}
+  '@grafana/faro-web-tracing@2.16.1':
+    resolution: {integrity: sha512-IBAuuxE9N3GA9gyha4026xNIQVokN01T0zY0nH1bCXsKDbi2f20LhbzFxOReL6dNjH6pH2KccR0W8kkAwq6p9Q==}
 
   '@img/colour@1.1.0':
     resolution: {integrity: sha512-Td76q7j57o/tLVdgS746cYARfSyxk8iEfRxewL9h4OMzYhbW4TAcppl0mT4eyqXddh6L/jwoM75mo7ixa/pCeQ==}
@@ -2493,7 +2493,7 @@ snapshots:
       ua-parser-js: 1.0.42
       web-vitals: 6.2.3
 
-  '@grafana/faro-web-tracing@2.16.0':
+  '@grafana/faro-web-tracing@2.16.1':
     dependencies:
       '@grafana/faro-web-sdk': 2.16.1
       '@opentelemetry/api': 1.9.1
